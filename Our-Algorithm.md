@@ -1,5 +1,5 @@
 **Class Dgraph:**
-
+1. connect:
 
 
 
@@ -17,5 +17,6 @@
 ***
 
 **Class Graph_GUI:**
+1. printGraph:
 
 ***
