@@ -1,5 +1,8 @@
 **Class Dgraph:**
 
+
+
+
 ***
 
 **Class Graph_Algo:**
@@ -10,6 +13,7 @@
 5. isConnected: Returns true if and only if (iff) there is a valid path from EVREY node to each other node.
 6. shortestPathDist: returns the length of the shortest path between src to dest.
 7. shortestPath: returns the the shortest path between src to dest - as an ordered List of nodes.
+8. TSP: computes a relatively short path which visit each node in the targets List.
 ***
 
 **Class Graph_GUI:**
