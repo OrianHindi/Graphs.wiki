@@ -12,6 +12,6 @@ In class Graph_Algo we did functions such as: isConnected that returns true or f
 
 **Class Graph_GUI:**
 
-Its allowed to display a graph, save it, run algorithms on it, and display his results. In Graph_GUI we did functions like: print graph, add edge, add node and more.
+This class allowed to display a graph, save it, run algorithms on it, and display his results. In Graph_GUI we did functions like: print graph, add edge, add node and more.
 
 ***
