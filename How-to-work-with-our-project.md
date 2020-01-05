@@ -1,3 +1,15 @@
+Hello user,
+
+at this page we will explain you all the interfaces, classes and functions.
+
+The graph is constructed from five packages:
+
+algorithms, data structur, GUI, test and utils.
+
+lets show you the three main packages:
+
+**data structure:**
+
 **graph-** this interface represents a graph with few functions.
 
 getters and setters, add node, connect, remove node and remove edge.
@@ -45,6 +57,8 @@ Tag- boolean factor to know if we was at that node.
 **Node-** this class implements node_data interface, and realize all the functions.
 
 the class include constructors.
+
+
 
 
 
