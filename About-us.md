@@ -1,6 +1,6 @@
 Hello user,
 
-We will introduce ourselves:
+Here we will introduce ourselves:
 
 my name is Shani, i'm 21 years old and now studies 2nd year of Computer science at Ariel university.
 Before that I did army Intelligence Service.
