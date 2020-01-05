@@ -58,8 +58,33 @@ Tag- boolean factor to know if we was at that node.
 
 the class include constructors.
 
+**algorithms:**
 
+**graph_algorithms-** this interface represents the algorithms are work on the graphs.
 
+with those algorithms we can to provide information about the graph.
+
+the properties of the interface:
+
+init- initialize graph.
+
+copy- deep copy of the graph.
+
+isConnected- we check if the graph is strong connected.
+
+shortestPathDist-
+
+shortestPath-
+
+TSP- 
+
+**Graph_Algo-** this class implements graph_algorithm and realize all the functions.
+
+in addition, we provide options to init and save the graph from file.
+
+We make some auxiliary functions to make it better and readable, like STPRec, transPose and DFSUtil.
+
+**GUI:**
 
 
 
