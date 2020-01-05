@@ -68,23 +68,23 @@ the properties of the interface:
 
 init- initialize graph.
 
+* you can init graph from file.
+
+* you can save graph to file.
+
 copy- deep copy of the graph.
 
 isConnected- we check if the graph is strong connected.
 
-returns true or false whether the graph is connected or not.
-
-graph is connected when it has at least one vertex and there is a path between every pair of vertices.
+returns true if and only if (iff) there is a valid path from EVREY node to each other node.
 
 shortestPathDist-  that function returns the length of the shortest path between src and dest.
 
-shortestPath-
+shortestPath- returns the the shortest path between src to dest - as an ordered List of nodes.
 
-TSP- 
+TSP- computes a relatively short path which visit each node in the targets List.
 
 **Graph_Algo-** this class implements graph_algorithm and realize all the functions.
-
-in addition, we provide options to init and save the graph from file.
 
 We make some auxiliary functions to make it better and readable, like STPRec, transPose and DFSUtil.
 
