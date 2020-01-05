@@ -8,7 +8,7 @@ algorithms, data structur, GUI, test and utils.
 
 lets show you the three main packages:
 
-**data structure:**
+**DATA STRUCTURE:**
 
 **graph-** this interface represents a graph with few functions.
 
@@ -58,7 +58,7 @@ Tag- boolean factor to know if we was at that node.
 
 the class include constructors.
 
-**algorithms:**
+**ALGORITHMS:**
 
 **graph_algorithms-** this interface represents the algorithms are work on the graphs.
 
