@@ -6,7 +6,7 @@ The graph is constructed from five packages:
 
 algorithms, data structur, GUI, test and utils.
 
-lets show you the three main packages:
+let us show you the three main packages:
 
 **DATA STRUCTURE:**
 
