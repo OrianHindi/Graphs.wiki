@@ -1,3 +1,19 @@
+**graph-** this interface represents a graph with few functions.
+
+getters and setters, add node, connect, remove node and remove edge.
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Class Dgraph:**
 
 In class Dgraph we did functions such as:
