@@ -2,6 +2,58 @@
 
 getters and setters, add node, connect, remove node and remove edge.
 
+**DGraph-** this class implements graph interface, and realize all the functions.
+
+in addition, DGraph implements Serializable.
+
+**edge_data-** this interface represents edge in the graph.
+
+edge is a line between two points.
+
+edge_data includes getters and setters of all the properties of the edge.
+
+the properties:
+
+Src- the point from which the edge get out
+
+Dest- the point from which the edge get in
+
+Weight- the "Weight" of the edge, is the "cost" to over on the edge.
+
+Tag- boolean factor to know if we was at that edge.
+
+**Edge-** this class implements edge_data interface, and realize all the functions.
+
+the class include constructors.
+
+**node_data-** this interface represents node in the graph. (point)
+
+node is a point in a graph. the nodes connected with edges.
+
+node_data includes getters and setters of all the properties of the node.
+
+the properties:
+
+Key- the number of the point. like ID.
+
+Location- the location at (x,y,z) 3D.
+
+Weight- " how much i pay to get this point ? "
+
+Tag- boolean factor to know if we was at that node.
+
+**Node-** this class implements node_data interface, and realize all the functions.
+
+the class include constructors.
+
+
+
+
+
+
+
+
+
 
 
 
