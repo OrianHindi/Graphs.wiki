@@ -2,6 +2,8 @@ Hello user,
 
 at this page we will explain you all the interfaces, classes and functions.
 
+if you want to work with our project, first- you have to know it.
+
 The graph is constructed from five packages:
 
 algorithms, data structur, GUI, test and utils.
