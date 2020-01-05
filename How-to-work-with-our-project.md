@@ -72,7 +72,11 @@ copy- deep copy of the graph.
 
 isConnected- we check if the graph is strong connected.
 
-shortestPathDist-
+returns true or false whether the graph is connected or not.
+
+graph is connected when it has at least one vertex and there is a path between every pair of vertices.
+
+shortestPathDist-  that function returns the length of the shortest path between src and dest.
 
 shortestPath-
 
@@ -86,6 +90,13 @@ We make some auxiliary functions to make it better and readable, like STPRec, tr
 
 **GUI:**
 
+**Graph_GUI-** this class represents the GUI of the project.
+
+here we "make it real". and you can see the graph on your eyes.
+
+the  class allowed to display a graph, save it, run algorithms on it, and display the results.
+
+we did functions like: print graph, add edge, add node and more.
 
 
 
@@ -105,28 +116,3 @@ We make some auxiliary functions to make it better and readable, like STPRec, tr
 
 
 
-**Class Dgraph:**
-
-In class Dgraph we did functions such as:
-
-remove node, remove edge,
-
-connect – that connects between two nodes,
-
-edgeSize – returns the number of edges and more functions.
-
-
-
-***
-
-**Class Graph_Algo:**
-
-In class Graph_Algo we did functions such as: isConnected that returns true or false whether the graph is connected. graph is connected when it has at least one vertex and there is a path between every pair of vertices. Another function is shortestPathDist that returns the length of the shortest path between src and dest.
-
-***
-
-**Class Graph_GUI:**
-
-This class allowed to display a graph, save it, run algorithms on it, and display his results. In Graph_GUI we did functions like: print graph, add edge, add node and more.
-
-***
