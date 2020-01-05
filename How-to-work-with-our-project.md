@@ -1,9 +1,13 @@
 **Class Dgraph:**
 
 In class Dgraph we did functions such as:
+
 remove node, remove edge,
+
 connect – that connects between two nodes,
+
 edgeSize – returns the number of edges and more functions.
+
 
 
 ***
